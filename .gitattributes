@@ -1,0 +1,4 @@
+# Sem conversÃ£o de fim de linha: o index.toml guarda o hash exato de cada arquivo.
+* -text
+*.bat text eol=crlf
+# Jars e zips ficam no Git normal (sem LFS): o link raw do GitHub precisa entregar o arquivo de verdade ao packwiz.

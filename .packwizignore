@@ -1,0 +1,6 @@
+tools/
+*.bat
+README.md
+.gitattributes
+.gitignore
+MELHORIAS.md

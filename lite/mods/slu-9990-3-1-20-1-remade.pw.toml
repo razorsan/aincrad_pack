@@ -1,0 +1,8 @@
+name = "slu_9990.3.1.20.1-remade"
+filename = "slu_9990.3.1.20.1-remade.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/razorsan/aincrad_pack/main/mods/slu_9990.3.1.20.1-remade.jar"
+hash-format = "sha256"
+hash = "1fdc8ff5816fd07d2021ab36ae4190ef27aff75efc3cb3c00317d3e9f423470b"

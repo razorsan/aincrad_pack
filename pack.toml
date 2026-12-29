@@ -1,0 +1,13 @@
+name = "Grimal"
+author = "razorsan"
+version = "0.5.13"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "639a40c248a054096ac0c72a7b327018020bb0876b1dcf1c767fccbd584d29c4"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

@@ -1,0 +1,8 @@
+name = "darkloot-forge-1.20.1-1.1.9a"
+filename = "darkloot-forge-1.20.1-1.1.9a.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/razorsan/aincrad_pack/main/mods/darkloot-forge-1.20.1-1.1.9a.jar"
+hash-format = "sha256"
+hash = "9b4106172b8ae53b5513c7000365c9b45b3b3d9dc241a817169e081c232be56e"

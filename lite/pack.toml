@@ -1,0 +1,13 @@
+name = "Grimal Lite"
+author = "raffasanttos"
+version = "0.5.12-lite"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "435d06a3890e560a1dd04c92c18efec8998d83797daaafc7cfd8f8f6fde6eb1d"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

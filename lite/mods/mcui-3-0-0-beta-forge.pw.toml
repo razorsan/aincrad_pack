@@ -1,0 +1,8 @@
+name = "mcui-3.0.0-BETA-forge"
+filename = "mcui-3.0.0-BETA-forge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/razorsan/aincrad_pack/main/mods/mcui-3.0.0-BETA-forge.jar"
+hash-format = "sha256"
+hash = "c3d5104c94e8c09e6df237abbfaf21f5e5a8b2bffc4865b3fb41ff108c45e84e"

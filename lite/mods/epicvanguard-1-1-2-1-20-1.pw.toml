@@ -1,0 +1,8 @@
+name = "EpicVanguard 1.1.2 [1.20.1]"
+filename = "EpicVanguard 1.1.2 [1.20.1].jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/razorsan/aincrad_pack/main/mods/EpicVanguard%201.1.2%20%5B1.20.1%5D.jar"
+hash-format = "sha256"
+hash = "b5808a4fdaabaf043451d03688a7ecdd1a034c5f01d3eec25db593f7d64fcdf9"
