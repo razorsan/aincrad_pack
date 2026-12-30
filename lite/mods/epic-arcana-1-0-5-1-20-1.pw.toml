@@ -1,0 +1,8 @@
+name = "Epic Arcana 1.0.5 [1.20.1]"
+filename = "Epic Arcana 1.0.5 [1.20.1].jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/razorsan/aincrad_pack/main/mods/Epic%20Arcana%201.0.5%20%5B1.20.1%5D.jar"
+hash-format = "sha256"
+hash = "3138352588474ab02515953fbdf64336fbb9bd75b50a82946cd1885da6e5159a"
