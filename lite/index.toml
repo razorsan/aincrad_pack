@@ -877,3 +877,8 @@ metafile = true
 file = "options.txt"
 hash = "a1f84334018d3a651d95f763adc242e2402526a9ecf8afcee26a19ea84f1000c"
 preserve = true
+
+[[files]]
+file = "mods/minecoloniesreforged-0-2-0-1-20-1.pw.toml"
+hash = "e59e5fdcd84ca35c759f10a6b414d82e8272dd2d1e18a7da61939d12bcb44dde"
+metafile = true

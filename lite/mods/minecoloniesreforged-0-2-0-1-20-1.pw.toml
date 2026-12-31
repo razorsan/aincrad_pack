@@ -1,0 +1,8 @@
+name = "MineColoniesReforged 0.2.0 [1.20.1]"
+filename = "MineColoniesReforged 0.2.0 [1.20.1].jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/razorsan/aincrad_pack/main/mods/MineColoniesReforged%200.2.0%20%5B1.20.1%5D.jar"
+hash-format = "sha256"
+hash = "e293099a8ee89357ebbc5bfd33e2a628b5d57c9a164619b2317b6512503095ca"
