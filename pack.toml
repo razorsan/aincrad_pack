@@ -1,12 +1,12 @@
 name = "Grimal"
 author = "razorsan"
-version = "0.5.16"
+version = "0.5.17"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "69f0c97f5661e21b55b204d0b18c76a2fe9cc810ae34ba90e18d51e2efb90712"
+hash = "6a70d9272302a737174917dae8be70f0066a505aba48879fda5c6d985060ca72"
 
 [versions]
 forge = "47.4.28"
