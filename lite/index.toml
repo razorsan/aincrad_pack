@@ -505,7 +505,7 @@ metafile = true
 
 [[files]]
 file = "mods/aincradmarket-0-9-3-1-20-1.pw.toml"
-hash = "9c3cce60000a9e36244b9bd598e9920bce91a905c1a965e405733039f4be14f8"
+hash = "f133e2da1137dbafd2ad77fbd10d05ff316a7dcc0cbb7d11ca4a74b34ba036d3"
 metafile = true
 
 [[files]]
@@ -635,7 +635,7 @@ metafile = true
 
 [[files]]
 file = "mods/epic-arcana-1-0-5-1-20-1.pw.toml"
-hash = "d0fea8f7da1c64b3974763df8100604fa9f2b04b43748e3ba24fbbe5a1139521"
+hash = "1d0b91adf44696e87fe83ff8918a7ac2fcc9128d7568d61e8d10af9b6fd0d84b"
 metafile = true
 
 [[files]]
